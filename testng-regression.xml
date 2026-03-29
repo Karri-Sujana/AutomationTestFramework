@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NXG Regression Suite" verbose="2" parallel="false">
+    <listeners>
+        <listener class-name="com.project.listeners.RetryListener"/>
+        <listener class-name="com.project.listeners.TestListener"/>
+    </listeners>
+    <test name="Regression">
+        <groups><run><include name="regression"/><exclude name="wip"/></run></groups>
+        <classes>
+            <class name="com.project.testscripts.EndToEndTest"/>
+        </classes>
+    </test>
+</suite>

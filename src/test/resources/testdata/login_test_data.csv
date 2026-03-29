@@ -1,0 +1,11 @@
+testId,description,username,password,expectedResult,expectedError
+LT_001,Valid standard user login,standarduser@nxg.com,Test@123,success,
+LT_002,Valid admin user login,admin@nxg.com,Admin@123,success,
+LT_003,Wrong password,standarduser@nxg.com,WrongPassword,failure,Invalid username or password
+LT_004,Non-existent user account,nobody@nxg.com,NoPass,failure,Invalid username or password
+LT_005,Empty username field,,Test@123,failure,Username is required
+LT_006,Empty password field,standarduser@nxg.com,,failure,Password is required
+LT_007,SQL injection in username,"' OR 1=1;--",password,failure,Invalid username or password
+LT_008,XSS in username,"<script>alert(1)</script>",password,failure,Invalid username or password
+LT_009,Max length username,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,Test@123,failure,Username too long
+LT_010,Special characters password,admin@nxg.com,!@#$%^&*(),failure,Invalid username or password

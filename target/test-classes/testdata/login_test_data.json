@@ -1,0 +1,60 @@
+{
+  "LoginTests": [
+    {
+      "testId": "LT_001",
+      "description": "Valid standard user login",
+      "username": "standarduser@nxg.com",
+      "password": "Test@123",
+      "expectedResult": "success",
+      "expectedWelcome": "Welcome, Standard User"
+    },
+    {
+      "testId": "LT_002",
+      "description": "Valid admin user login",
+      "username": "admin@nxg.com",
+      "password": "Admin@123",
+      "expectedResult": "success",
+      "expectedWelcome": "Welcome, Admin"
+    },
+    {
+      "testId": "LT_003",
+      "description": "Wrong password",
+      "username": "standarduser@nxg.com",
+      "password": "WrongPassword",
+      "expectedResult": "failure",
+      "expectedError": "Invalid username or password"
+    },
+    {
+      "testId": "LT_004",
+      "description": "Non-existent user",
+      "username": "nobody@nxg.com",
+      "password": "NoPass",
+      "expectedResult": "failure",
+      "expectedError": "Invalid username or password"
+    },
+    {
+      "testId": "LT_005",
+      "description": "Empty username",
+      "username": "",
+      "password": "Test@123",
+      "expectedResult": "failure",
+      "expectedError": "Username is required"
+    }
+  ],
+  "Users": [
+    {
+      "role": "admin",
+      "username": "admin@nxg.com",
+      "password": "Admin@123",
+      "firstName": "Admin",
+      "lastName": "User"
+    },
+    {
+      "role": "standard",
+      "username": "standarduser@nxg.com",
+      "password": "Test@123",
+      "firstName": "Standard",
+      "lastName": "User"
+    }
+  ]
+}

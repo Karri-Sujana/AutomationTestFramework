@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN" monitorInterval="30">
+
+    <Properties>
+        <Property name="LOG_DIR">logs</Property>
+        <Property name="LOG_PATTERN">%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] [%X{testName}] %-5level %logger{36} - %msg%n</Property>
+        <Property name="CONSOLE_PATTERN">%d{HH:mm:ss.SSS} [%highlight{%-5level}] [%t] %msg%n</Property>
+    </Properties>
+
+    <Appenders>
+
+        <!-- Console: coloured output for developer / CI feedback -->
+        <Console name="ConsoleAppender" target="SYSTEM_OUT">
+            <PatternLayout pattern="${CONSOLE_PATTERN}"/>
+        </Console>
+
+        <!-- Rolling file: full structured logs retained for post-analysis -->
+        <RollingFile name="FileAppender"
+                     fileName="${LOG_DIR}/nxg-framework.log"
+                     filePattern="${LOG_DIR}/nxg-framework-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            <Policies>
+                <!-- Roll at midnight -->
+                <TimeBasedTriggeringPolicy/>
+                <!-- Roll when file reaches 20 MB -->
+                <SizeBasedTriggeringPolicy size="20MB"/>
+            </Policies>
+            <!-- Keep last 30 rolled files -->
+            <DefaultRolloverStrategy max="30"/>
+        </RollingFile>
+
+        <!-- Separate file for FAILURES only — quick failure review -->
+        <RollingFile name="FailureAppender"
+                     fileName="${LOG_DIR}/nxg-failures.log"
+                     filePattern="${LOG_DIR}/nxg-failures-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            <ThresholdFilter level="ERROR" onMatch="ACCEPT" onMismatch="DENY"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+        </RollingFile>
+
+    </Appenders>
+
+    <Loggers>
+        <!-- Framework root logger -->
+        <Logger name="NXGFramework" level="INFO" additivity="false">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+            <AppenderRef ref="FailureAppender"/>
+        </Logger>
+
+        <!-- Suppress noisy library loggers -->
+        <Logger name="org.openqa.selenium" level="WARN"/>
+        <Logger name="io.github.bonigarcia" level="WARN"/>
+        <Logger name="org.apache.http"      level="WARN"/>
+        <Logger name="io.restassured"       level="WARN"/>
+        <Logger name="com.aventstack"       level="WARN"/>
+
+        <Root level="WARN">
+            <AppenderRef ref="ConsoleAppender"/>
+        </Root>
+    </Loggers>
+
+</Configuration>

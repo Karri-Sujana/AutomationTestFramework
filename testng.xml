@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    NXG Framework — Master Suite
+    Run: mvn clean test
+    Headless: mvn clean test -Pheadless
+    Smoke: mvn clean test -Psmoke
+    Replay failed: mvn clean test -DreplayFailed=true
+-->
+<suite name="NXG End-to-End Suite" verbose="2"
+       parallel="false" thread-count="1">
+
+    <listeners>
+        <listener class-name="com.project.listeners.RetryListener"/>
+        <listener class-name="com.project.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Sample Site End-to-End Tests" preserve-order="true">
+        <classes>
+            <class name="com.project.testscripts.EndToEndTest"/>
+        </classes>
+    </test>
+
+</suite>

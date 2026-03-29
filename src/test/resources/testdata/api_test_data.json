@@ -1,0 +1,81 @@
+{
+  "CreateUserTests": [
+    {
+      "testId": "API_001",
+      "description": "Create user with all required fields",
+      "requestBody": {
+        "name": "John Doe",
+        "job": "QA Engineer"
+      },
+      "expectedStatusCode": 201,
+      "expectedFields": ["id", "name", "job", "createdAt"]
+    },
+    {
+      "testId": "API_002",
+      "description": "Create user with special characters in name",
+      "requestBody": {
+        "name": "José García-López",
+        "job": "Test Manager"
+      },
+      "expectedStatusCode": 201,
+      "expectedFields": ["id", "name", "job", "createdAt"]
+    },
+    {
+      "testId": "API_003",
+      "description": "Create user with missing optional fields",
+      "requestBody": {
+        "name": "Minimal User"
+      },
+      "expectedStatusCode": 201,
+      "expectedFields": ["id", "createdAt"]
+    }
+  ],
+  "GetUserTests": [
+    {
+      "testId": "API_004",
+      "description": "Get existing user by valid ID",
+      "userId": 2,
+      "expectedStatusCode": 200,
+      "expectedEmail": "janet.weaver@reqres.in"
+    },
+    {
+      "testId": "API_005",
+      "description": "Get user with non-existent ID",
+      "userId": 9999,
+      "expectedStatusCode": 404
+    }
+  ],
+  "UpdateUserTests": [
+    {
+      "testId": "API_006",
+      "description": "Update user name using PUT",
+      "userId": 2,
+      "method": "PUT",
+      "requestBody": {
+        "name": "Updated Name",
+        "job": "Updated Job"
+      },
+      "expectedStatusCode": 200,
+      "expectedFields": ["name", "job", "updatedAt"]
+    },
+    {
+      "testId": "API_007",
+      "description": "Partial update using PATCH",
+      "userId": 2,
+      "method": "PATCH",
+      "requestBody": {
+        "job": "Senior QA"
+      },
+      "expectedStatusCode": 200,
+      "expectedFields": ["job", "updatedAt"]
+    }
+  ],
+  "DeleteUserTests": [
+    {
+      "testId": "API_008",
+      "description": "Delete existing user",
+      "userId": 2,
+      "expectedStatusCode": 204
+    }
+  ]
+}

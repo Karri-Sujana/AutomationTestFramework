@@ -1,0 +1,17 @@
+{
+  "textbox": [
+    { "testId": "TB_001", "firstName": "John",   "lastName": "Doe",     "comment": "Test user 1" },
+    { "testId": "TB_002", "firstName": "Jane",   "lastName": "Smith",   "comment": "Test user 2" },
+    { "testId": "TB_003", "firstName": "Alice",  "lastName": "Walker",  "comment": "Test user 3" },
+    { "testId": "TB_004", "firstName": "Bob",    "lastName": "Builder", "comment": "Test user 4" }
+  ],
+  "form": [
+    { "testId": "FM_001", "firstName": "Alice",   "lastName": "Walker",  "comment": "Form test 1", "radio": "Yes", "checkbox1": true, "checkbox2": false },
+    { "testId": "FM_002", "firstName": "Bob",     "lastName": "Builder", "comment": "Form test 2", "radio": "No",  "checkbox1": false,"checkbox2": true  },
+    { "testId": "FM_003", "firstName": "Charlie", "lastName": "Brown",   "comment": "Form test 3", "radio": "Yes", "checkbox1": true, "checkbox2": true  }
+  ],
+  "navigation": [
+    { "testId": "NAV_001", "url": "https://artoftesting.com/samplesiteforselenium", "expectedTitle": "Sample" },
+    { "testId": "NAV_002", "url": "https://artoftesting.com",                        "expectedTitle": "Art"    }
+  ]
+}

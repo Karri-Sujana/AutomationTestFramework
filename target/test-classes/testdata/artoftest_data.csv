@@ -1,0 +1,5 @@
+testId,firstName,lastName,comment,radio,checkbox1,checkbox2
+TB_001,John,Doe,Test user 1,Yes,true,false
+TB_002,Jane,Smith,Test user 2,No,false,true
+TB_003,Alice,Walker,Test user 3,Yes,true,true
+TB_004,Bob,Builder,Test user 4,No,false,false

@@ -1,0 +1,51 @@
+[ {
+  "testName" : "testDoubleClick",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.doubleClick] unexpected alert open: {Alert text : Hi! Art Of Testing, Here!}\n  (Session info: chrome=146.0.7680.165): Hi! Art Of Testing, Here!\nBuild info: version: '4.18.1', revision: 'b1d3319b48'\nSystem info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.12'\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [b2426d264b005bd7bb5b2c9f0e627699, findElement {using=id, value=dblClkBtn}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\\Users\\Dell\\AppData\\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53377}, goog:processID: 5336, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53377/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: b2426d264b005bd7bb5b2c9f0e627699",
+  "timestamp" : "2026-03-27T19:13:06.118011500"
+}, {
+  "testName" : "testTextboxInput",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.clear] Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: lname' (tried for 20 second(s) with 500 milliseconds interval)",
+  "timestamp" : "2026-03-27T19:13:28.472168100"
+}, {
+  "testName" : "testDragAndDrop",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.dragAndDropManual] Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: sourceImage' (tried for 20 second(s) with 500 milliseconds interval)",
+  "timestamp" : "2026-03-27T19:14:16.780558600"
+}, {
+  "testName" : "testFormSubmission",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.clear] Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: lname' (tried for 20 second(s) with 500 milliseconds interval)",
+  "timestamp" : "2026-03-27T19:14:40.039887100"
+}, {
+  "testName" : "testFormSubmission",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.clear] Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: lname' (tried for 20 second(s) with 500 milliseconds interval)",
+  "timestamp" : "2026-03-27T19:15:01.831752800"
+}, {
+  "testName" : "testFormSubmission",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.clear] Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: lname' (tried for 20 second(s) with 500 milliseconds interval)",
+  "timestamp" : "2026-03-27T19:15:23.591499600"
+}, {
+  "testName" : "testFormSubmission",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.clear] Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: lname' (tried for 20 second(s) with 500 milliseconds interval)",
+  "timestamp" : "2026-03-27T19:15:45.484361"
+}, {
+  "testName" : "testFormSubmission",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.clear] Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: lname' (tried for 20 second(s) with 500 milliseconds interval)",
+  "timestamp" : "2026-03-27T19:16:07.259997400"
+}, {
+  "testName" : "testFullEndToEndJourney",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.clear] Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: lname' (tried for 20 second(s) with 500 milliseconds interval)",
+  "timestamp" : "2026-03-27T19:16:29.052410800"
+}, {
+  "testName" : "testFullEndToEndJourney",
+  "failureType" : "RuntimeException",
+  "message" : "[UIActions.clear] Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: lname' (tried for 20 second(s) with 500 milliseconds interval)",
+  "timestamp" : "2026-03-27T19:16:50.629250700"
+} ]
